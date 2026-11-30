@@ -1,19 +1,22 @@
-name: Nachtschicht
+name: Levelbau
 
+# Läuft nur auf Anfrage: wenn jobs.json oder run.json hochgeladen werden,
+# oder von Hand über "Run workflow".
 on:
-  schedule:
-    - cron: "0 21 * * *"      # jeden Abend 21:00 UTC (22:00 Winterzeit / 23:00 Sommerzeit)
+  push:
+    branches: [main]
+    paths: [jobs.json, run.json]
   workflow_dispatch:
     inputs:
       minutes:
         description: "Laufzeit je Helfer in Minuten (max. 330)"
-        default: "330"
+        default: "30"
 
 permissions:
   contents: write
 
 concurrency:
-  group: nachtschicht
+  group: levelbau
   cancel-in-progress: false
 
 jobs:
@@ -45,7 +48,8 @@ jobs:
           ./godot --headless --path . --import || true
       - name: Level bauen (ein Helfer je Prozessorkern)
         run: |
-          MIN="${{ github.event.inputs.minutes || '330' }}"
+          MIN="${{ github.event.inputs.minutes }}"
+          if [ -z "$MIN" ]; then MIN=$(jq -r '.minutes // 30' run.json); fi
           CORES=$(nproc)
           for p in $(seq 0 $((CORES - 1))); do
             SEED=$(( ${{ matrix.job.seed }} + ${{ github.run_number }} * 100 + p ))
@@ -80,6 +84,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results
-          git commit -m "Nachtschicht ${{ github.run_number }}" || exit 0
+          git commit -m "Levelbau ${{ github.run_number }}" || exit 0
           git pull --rebase
           git push
