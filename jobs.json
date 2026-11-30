@@ -1,0 +1,9 @@
+[
+  {"out": "night_12b", "seed": 120000, "args": "--world=12 --shroom=3 --crumble=4 --w0=11 --w1=16 --h0=7 --h1=10 --len0=26 --len1=64 --cap=200000 --count=6 --t0=0.3 --t1=0.9"},
+  {"out": "night_12",  "seed": 121000, "args": "--world=12 --shroom=3 --len0=12 --len1=48 --cap=150000 --count=8 --t0=0.5 --t1=0.95"},
+  {"out": "night_7b",  "seed": 70000,  "args": "--world=7 --ramp=3 --crumble=3 --light=1 --w0=12 --w1=18 --h0=8 --h1=11 --cap=150000 --len0=28 --len1=75 --count=4 --t0=0.4 --t1=0.9"},
+  {"out": "night_8b",  "seed": 80000,  "args": "--world=8 --tide=2 --ramp=1 --crumble=3 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=300000 --count=4 --t0=0.5 --t1=0.9"},
+  {"out": "night_4c",  "seed": 40000,  "args": "--world=4 --tele=2 --crumble=4 --w0=12 --w1=19 --h0=8 --h1=12 --cap=150000 --len0=30 --len1=80 --count=4 --t0=0.4 --t1=0.9"},
+  {"out": "night_10b", "seed": 100000, "args": "--world=10 --caramel=3 --belt=2 --ice=2 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=200000 --count=6 --t0=0.3 --t1=0.9"},
+  {"out": "night_11b", "seed": 110000, "args": "--world=11 --ghost=1 --crumble=4 --tele=1 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=200000 --count=6 --t0=0.3 --t1=0.9"}
+]

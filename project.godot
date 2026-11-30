@@ -1,0 +1,7 @@
+; Minimales Godot-Projekt nur für den Rätsel-Generator (ohne Spiel).
+config_version=5
+
+[application]
+
+config/name="puzzle-generator"
+config/features=PackedStringArray("4.7")

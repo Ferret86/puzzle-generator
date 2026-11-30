@@ -1,0 +1,85 @@
+name: Nachtschicht
+
+on:
+  schedule:
+    - cron: "0 21 * * *"      # jeden Abend 21:00 UTC (22:00 Winterzeit / 23:00 Sommerzeit)
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Laufzeit je Helfer in Minuten (max. 330)"
+        default: "330"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nachtschicht
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(jq -c . jobs.json)" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Godot holen
+        run: |
+          curl -sSL -o godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q godot.zip
+          mv Godot_v4.7.2-stable_linux.x86_64 godot
+          chmod +x godot
+          ./godot --headless --path . --import || true
+      - name: Level bauen (ein Helfer je Prozessorkern)
+        run: |
+          MIN="${{ github.event.inputs.minutes || '330' }}"
+          CORES=$(nproc)
+          for p in $(seq 0 $((CORES - 1))); do
+            SEED=$(( ${{ matrix.job.seed }} + ${{ github.run_number }} * 100 + p ))
+            OUT="${{ matrix.job.out }}_g${{ github.run_number }}p${p}"
+            timeout "${MIN}m" ./godot --headless --path . --script res://tools/generate.gd -- \
+              --tricky=1 --tries=10000000 ${{ matrix.job.args }} --seed=$SEED --out=$OUT > "log_$OUT.txt" 2>&1 &
+          done
+          wait || true
+          tail -n 3 log_*.txt || true
+          ls -la data
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.job.out }}
+          path: data/night_*.gd
+          if-no-files-found: ignore
+          retention-days: 7
+
+  collect:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: incoming
+          merge-multiple: true
+      - name: Ergebnisse sichern
+        run: |
+          mkdir -p results
+          cp incoming/*.gd results/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Nachtschicht ${{ github.run_number }}" || exit 0
+          git pull --rebase
+          git push
