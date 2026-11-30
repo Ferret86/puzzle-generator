@@ -12,6 +12,16 @@ const LEVELS := [
 		" __1P__H___",
 		" __R___H___",
 	]},
+	{"sol": "LDDDRUUULURRLDDRRUURULRURRRDDDDLUUUURRDDDDR", "fast": "LDDDRUUULURRLDDRRUURULRURRDDRRDDDRD", "map": [
+		"__T__Am___~___",
+		"_T1__H____~___",
+		"_____H___m~__m",
+		"_PR__HH___~___",
+		"______H___~~_R",
+		"_B_TR_H__c_~__",
+		"c_____HB_c_~cE",
+		"R_____HRR__~_R",
+	]},
 	{"sol": "ULUURUUULURRRDRDLDRDLUUUUURRDRRURRDDDDDDLDURRUU", "fast": "ULUURUUULURRRURRDRRURRRDDDD", "map": [
 		"  _~_m_T_mH___",
 		"___~_R____H___",

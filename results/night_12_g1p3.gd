@@ -2,6 +2,27 @@ extends RefCounted
 ## Automatisch erzeugt von tools/generate.gd – nicht von Hand ändern.
 
 const LEVELS := [
+	{"sol": "DRRRRRUUUULLDURDRRDDDLDDRRULLRUUURRRURRDLU", "fast": "DRRRRRDRRUURDLDDRRULLRUUURRRRD", "map": [
+		" cm~m__T_H___ ",
+		"Tc_~_____H_cc_",
+		"_T_~___T_A___m",
+		"P_~~__R__H__E_",
+		"_B~___T_BHH__c",
+		"R_~___1___H__T",
+		"  ~_T_____H_  ",
+	]},
+	{"sol": "LLRUUUULUURUULDDLDDRULURRRRRRDRURULLDDRRDUUR", "fast": "LUUUULUURUULDDLDDRULURRRRRRRRRRRUU", "map": [
+		" __R~__c_~_  ",
+		"____~____~cET",
+		"TB_T~___m~~__",
+		"____~__B_~c__",
+		"__R_~____~___",
+		"___T~___m~___",
+		"TT__~___R~T__",
+		"____~____~___",
+		" ___~R___~R__",
+		" c_P~____~T_m",
+	]},
 	{"sol": "DLLURURDDLDRRUUULURURDLDDDDDDRRRURUURUULLUURDDD", "fast": "DLLURURDDLDRRUUULURURDLDDDDDDRRRURUUU", "map": [
 		" __A_c_Hc_  ",
 		"T__HmB_H____",
@@ -32,6 +53,15 @@ const LEVELS := [
 		"___1H___HH_mT_",
 		"____H_BTD__BE_",
 		"P_R_A__RH_____",
+	]},
+	{"sol": "LLULDULUDRRRLURRDLDRUULULUURDDDULUDRRRURDDDLDRRRRRRRRRUULUURRDDDD", "fast": "LLULDULUDRRRLURRDLDRUULULUURDDDULUDRRRLURRDLDRRRRRRRRRR", "map": [
+		"  ___~___~____",
+		"c_~T_~___~m_~_",
+		"_B___~T__~_c_c",
+		"m__Tc~___~~_T_",
+		"TB_mP~____~___",
+		"_____~_TT_~T__",
+		"  R__~____~__E",
 	]},
 	{"sol": "RUURDDLUULURRDLDRRRRRUUUUURDDLDDDDURRDDLLLLULLDRRRRRRRRRRRUULUUURUU", "fast": "RUURDDLUULURRDLDRRRRRUULULDDURRDDLLLLULLDRRRRRRRRRRRUUUUUUU", "map": [
 		" __~__c_~__E",
