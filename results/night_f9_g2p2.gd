@@ -1,0 +1,63 @@
+extends RefCounted
+## Automatisch erzeugt von tools/forge_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"sol": "URRRRUURLDDDRUURULLLLLURDRRRDDDDRRRRRUUU", "fast": "URRRRUURDRUDDLDDRRRRRUUU", "score": 31.6, "map": [
+		" _cc~K__H__R",
+		"_R__~_N_H_T_",
+		"__R~~___H__E",
+		"__B~_B__H___",
+		"_P_~___ZH_T_",
+		"___~____G___",
+	]},
+	{"sol": "RUUUUUULDRDDLLURRDRUDDLDRRRUUURURUULLRDDDLDDDRRRRRRUUUUU", "fast": "RUUUUUULDRDDLLURRDRUDDLDRRRRRRRRRUUUUU", "score": 35.6, "map": [
+		"  TzHc_c~___",
+		"____HB__~T_E",
+		"KM__H___~___",
+		"____HB_~~___",
+		"____H_T~_~T_",
+		"___BH__~____",
+		"T___G__~____",
+		"TP__H_T~__  ",
+	]},
+	{"sol": "ULDLURDDRDDLLURRRRRRRUUUULULRDRDDDDRRRD", "fast": "ULDLURDDRDDLLURRRRRRRRRRD", "score": 36.9, "map": [
+		" T__HccR~_T__",
+		"__K_H_B_~__R_",
+		"_M_HHR__~~___",
+		"_BPH_____~___",
+		"Z__HT____~___",
+		"___G_____~___",
+		"___H_____~E_ ",
+	]},
+	{"sol": "LURUULLDRURURLDDLDRDRRDRRRRUU", "fast": "LUULURURDDLDRDRRDRRRRUU", "score": 39.2, "map": [
+		"  __H___R_R",
+		"__BcH_T____",
+		"___zH_T____",
+		"____HH_____",
+		"KM___H__E__",
+		"__P__H_____",
+		"_____G____T",
+		"  _R_H_____",
+	]},
+	{"sol": "RRUURUULULRDRDDDLDDLULLDDRULURRDRURRRRRRRURR", "fast": "RRUURDLDDLULLDDRULURRDRURRRRRRRURR", "score": 40.6, "map": [
+		"  cc_H__T~___",
+		"__T_BH__R~___",
+		"___K_H_T_~___",
+		"_____HH__~R__",
+		"Y___BTH_~~__E",
+		"_P____G_~__T_",
+		"__M_T_H_~T__ ",
+		"__T_T_HT~_T_ ",
+	]},
+	{"sol": "DRULLDDDRULUURRDLULDRRUUULULRUDDRDRRRURRRRRD", "fast": "DRULLDDDRULUURRDLULDRRUURRRURRRRRD", "score": 47.4, "map": [
+		"  THTT_~__ ",
+		"TcBHT__~___",
+		"c__H___~___",
+		"zc_H__B~___",
+		"_R_G___~__E",
+		"_PBH__T~___",
+		"_N_H_T_~___",
+		"__KH___~___",
+		"___H___~___",
+	]},
+]
