@@ -32,7 +32,7 @@ var req_states := 0   # Mindestgröße des Suchraums (0 = egal) – Maß für ec
 var req_turns := 0    # Mindestzahl Kistenkurven (zusätzlich zur t-Regel)
 var req_pushes := 0   # Mindestzahl Kistenstöße
 var req_crates := 0   # Mindestzahl Kisten
-var fast_checks := false  # Rätselwerkstatt: Prüfungen mit Tiefengrenze
+var fast_checks := false  # schnelle Prüfungen mit Tiefengrenze
 var main_states := 0  # besuchte Zustände der Hauptsuche im letzten Versuch
 var last_states := 0  # besuchte Zustände der letzten Suche
 var debug_shown := 0

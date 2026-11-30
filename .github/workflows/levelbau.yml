@@ -54,8 +54,10 @@ jobs:
           for p in $(seq 0 $((CORES - 1))); do
             SEED=$(( ${{ matrix.job.seed }} + ${{ github.run_number }} * 100 + p ))
             OUT="${{ matrix.job.out }}_g${{ github.run_number }}p${p}"
-            timeout "${MIN}m" ./godot --headless --path . --script res://tools/generate.gd -- \
-              --tricky=1 --tries=10000000 ${{ matrix.job.args }} --seed=$SEED --out=$OUT > "log_$OUT.txt" 2>&1 &
+            TOOL="${{ matrix.job.tool || 'generate' }}"
+            EXTRA=""
+            if [ "$TOOL" = "generate" ]; then EXTRA="--tricky=1 --tries=10000000"; fi
+            timeout "${MIN}m" ./godot --headless --path . --script res://tools/$TOOL.gd -- $EXTRA ${{ matrix.job.args }} --seed=$SEED --out=$OUT > "log_$OUT.txt" 2>&1 &
           done
           wait || true
           tail -n 3 log_*.txt || true

@@ -1,9 +1,134 @@
 [
-  {"out": "night_12b", "seed": 120000, "args": "--world=12 --shroom=3 --crumble=4 --w0=11 --w1=16 --h0=7 --h1=10 --len0=26 --len1=64 --cap=200000 --count=6 --t0=0.3 --t1=0.9"},
-  {"out": "night_12",  "seed": 121000, "args": "--world=12 --shroom=3 --len0=12 --len1=48 --cap=150000 --count=8 --t0=0.5 --t1=0.95"},
-  {"out": "night_7b",  "seed": 70000,  "args": "--world=7 --ramp=3 --crumble=3 --light=1 --w0=12 --w1=18 --h0=8 --h1=11 --cap=150000 --len0=28 --len1=75 --count=4 --t0=0.4 --t1=0.9"},
-  {"out": "night_8b",  "seed": 80000,  "args": "--world=8 --tide=2 --ramp=1 --crumble=3 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=300000 --count=4 --t0=0.5 --t1=0.9"},
-  {"out": "night_4c",  "seed": 40000,  "args": "--world=4 --tele=2 --crumble=4 --w0=12 --w1=19 --h0=8 --h1=12 --cap=150000 --len0=30 --len1=80 --count=4 --t0=0.4 --t1=0.9"},
-  {"out": "night_10b", "seed": 100000, "args": "--world=10 --caramel=3 --belt=2 --ice=2 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=200000 --count=6 --t0=0.3 --t1=0.9"},
-  {"out": "night_11b", "seed": 110000, "args": "--world=11 --ghost=1 --crumble=4 --tele=1 --w0=11 --w1=16 --h0=7 --h1=10 --len0=30 --len1=70 --cap=200000 --count=6 --t0=0.3 --t1=0.9"}
+  {
+    "out": "night_f1",
+    "seed": 500000,
+    "tool": "forge_run",
+    "args": "--world=1 --d0=0.0 --d1=0.25 --cap=60000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f2",
+    "seed": 501000,
+    "tool": "forge_run",
+    "args": "--world=2 --crumble=3 --d0=0.1 --d1=0.35 --cap=60000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f3",
+    "seed": 502000,
+    "tool": "forge_run",
+    "args": "--world=3 --ice=2 --d0=0.15 --d1=0.4 --cap=60000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f3c",
+    "seed": 503000,
+    "tool": "forge_run",
+    "args": "--world=3 --ice=3 --crumble=3 --d0=0.3 --d1=0.55 --cap=100000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f4",
+    "seed": 504000,
+    "tool": "forge_run",
+    "args": "--world=4 --tele=1 --d0=0.2 --d1=0.45 --cap=80000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f4c",
+    "seed": 505000,
+    "tool": "forge_run",
+    "args": "--world=4 --tele=2 --crumble=3 --d0=0.35 --d1=0.6 --cap=120000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f5",
+    "seed": 506000,
+    "tool": "forge_run",
+    "args": "--world=5 --cloud=2 --d0=0.25 --d1=0.5 --cap=80000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f5c",
+    "seed": 507000,
+    "tool": "forge_run",
+    "args": "--world=5 --cloud=3 --ice=2 --crumble=3 --d0=0.4 --d1=0.65 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f6",
+    "seed": 508000,
+    "tool": "forge_run",
+    "args": "--world=6 --belt=2 --d0=0.3 --d1=0.55 --cap=100000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f6c",
+    "seed": 509000,
+    "tool": "forge_run",
+    "args": "--world=6 --belt=3 --tele=1 --ice=2 --d0=0.45 --d1=0.7 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f7",
+    "seed": 510000,
+    "tool": "forge_run",
+    "args": "--world=7 --ramp=2 --d0=0.35 --d1=0.6 --cap=100000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f7b",
+    "seed": 511000,
+    "tool": "forge_run",
+    "args": "--world=7 --ramp=3 --crumble=3 --light=1 --d0=0.5 --d1=0.75 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f8",
+    "seed": 512000,
+    "tool": "forge_run",
+    "args": "--world=8 --tide=1 --d0=0.4 --d1=0.65 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f8b",
+    "seed": 513000,
+    "tool": "forge_run",
+    "args": "--world=8 --tide=2 --ramp=1 --crumble=3 --d0=0.55 --d1=0.8 --cap=200000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f9",
+    "seed": 514000,
+    "tool": "forge_run",
+    "args": "--world=9 --light=1 --d0=0.45 --d1=0.7 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f9b",
+    "seed": 515000,
+    "tool": "forge_run",
+    "args": "--world=9 --light=1 --ice=2 --d0=0.6 --d1=0.85 --cap=200000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f10",
+    "seed": 516000,
+    "tool": "forge_run",
+    "args": "--world=10 --caramel=2 --d0=0.5 --d1=0.75 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f10b",
+    "seed": 517000,
+    "tool": "forge_run",
+    "args": "--world=10 --caramel=3 --belt=2 --ice=2 --d0=0.65 --d1=0.9 --cap=200000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f11",
+    "seed": 518000,
+    "tool": "forge_run",
+    "args": "--world=11 --ghost=1 --d0=0.55 --d1=0.8 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f11b",
+    "seed": 519000,
+    "tool": "forge_run",
+    "args": "--world=11 --ghost=1 --crumble=4 --tele=1 --d0=0.7 --d1=0.95 --cap=200000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f12",
+    "seed": 520000,
+    "tool": "forge_run",
+    "args": "--world=12 --shroom=2 --d0=0.6 --d1=0.85 --cap=150000 --count=10 --iters=120"
+  },
+  {
+    "out": "night_f12b",
+    "seed": 521000,
+    "tool": "forge_run",
+    "args": "--world=12 --shroom=3 --crumble=4 --d0=0.75 --d1=1.0 --cap=200000 --count=10 --iters=120"
+  }
 ]
