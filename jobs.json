@@ -1,134 +1,122 @@
 [
   {
-    "out": "night_f1",
-    "seed": 600000,
-    "tool": "forge_run",
-    "args": "--world=1 --d0=0.0 --d1=0.25 --cap=60000 --count=30 --iters=260"
+    "out": "night_riese_basis",
+    "seed": 700000,
+    "tool": "giant_run",
+    "args": "--d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f2",
-    "seed": 601000,
-    "tool": "forge_run",
-    "args": "--world=2 --crumble=3 --d0=0.1 --d1=0.35 --cap=60000 --count=30 --iters=260"
+    "out": "night_riese_basis2",
+    "seed": 701000,
+    "tool": "giant_run",
+    "args": "--d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f3",
-    "seed": 602000,
-    "tool": "forge_run",
-    "args": "--world=3 --ice=2 --d0=0.15 --d1=0.4 --cap=60000 --count=30 --iters=260"
+    "out": "night_riese_basis3",
+    "seed": 702000,
+    "tool": "giant_run",
+    "args": "--d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f3c",
-    "seed": 603000,
-    "tool": "forge_run",
-    "args": "--world=3 --ice=3 --crumble=3 --d0=0.3 --d1=0.55 --cap=100000 --count=30 --iters=260"
+    "out": "night_riese_eis",
+    "seed": 703000,
+    "tool": "giant_run",
+    "args": "--ice=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f4",
-    "seed": 604000,
-    "tool": "forge_run",
-    "args": "--world=4 --tele=1 --d0=0.2 --d1=0.45 --cap=80000 --count=30 --iters=260"
+    "out": "night_riese_eis2",
+    "seed": 704000,
+    "tool": "giant_run",
+    "args": "--ice=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f4c",
-    "seed": 605000,
-    "tool": "forge_run",
-    "args": "--world=4 --tele=2 --crumble=3 --d0=0.35 --d1=0.6 --cap=120000 --count=30 --iters=260"
+    "out": "night_riese_brueche",
+    "seed": 705000,
+    "tool": "giant_run",
+    "args": "--crumble=3 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f5",
-    "seed": 606000,
-    "tool": "forge_run",
-    "args": "--world=5 --cloud=2 --d0=0.25 --d1=0.5 --cap=80000 --count=30 --iters=260"
+    "out": "night_riese_brueche2",
+    "seed": 706000,
+    "tool": "giant_run",
+    "args": "--crumble=3 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f5c",
-    "seed": 607000,
-    "tool": "forge_run",
-    "args": "--world=5 --cloud=3 --ice=2 --crumble=3 --d0=0.4 --d1=0.65 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_band",
+    "seed": 707000,
+    "tool": "giant_run",
+    "args": "--belt=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f6",
-    "seed": 608000,
-    "tool": "forge_run",
-    "args": "--world=6 --belt=2 --d0=0.3 --d1=0.55 --cap=100000 --count=30 --iters=260"
+    "out": "night_riese_band2",
+    "seed": 708000,
+    "tool": "giant_run",
+    "args": "--belt=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f6c",
-    "seed": 609000,
-    "tool": "forge_run",
-    "args": "--world=6 --belt=3 --tele=1 --ice=2 --d0=0.45 --d1=0.7 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_karamell",
+    "seed": 709000,
+    "tool": "giant_run",
+    "args": "--caramel=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f7",
-    "seed": 610000,
-    "tool": "forge_run",
-    "args": "--world=7 --ramp=2 --d0=0.35 --d1=0.6 --cap=100000 --count=30 --iters=260"
+    "out": "night_riese_karamell2",
+    "seed": 710000,
+    "tool": "giant_run",
+    "args": "--caramel=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f7b",
-    "seed": 611000,
-    "tool": "forge_run",
-    "args": "--world=7 --ramp=3 --crumble=3 --light=1 --d0=0.5 --d1=0.75 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_pilz",
+    "seed": 711000,
+    "tool": "giant_run",
+    "args": "--shroom=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f8",
-    "seed": 612000,
-    "tool": "forge_run",
-    "args": "--world=8 --tide=1 --d0=0.4 --d1=0.65 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_pilz2",
+    "seed": 712000,
+    "tool": "giant_run",
+    "args": "--shroom=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f8b",
-    "seed": 613000,
-    "tool": "forge_run",
-    "args": "--world=8 --tide=2 --ramp=1 --crumble=3 --d0=0.55 --d1=0.8 --cap=200000 --count=30 --iters=260"
+    "out": "night_riese_eisbruch",
+    "seed": 713000,
+    "tool": "giant_run",
+    "args": "--ice=2 --crumble=3 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f9",
-    "seed": 614000,
-    "tool": "forge_run",
-    "args": "--world=9 --light=1 --d0=0.45 --d1=0.7 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_eisbruch2",
+    "seed": 714000,
+    "tool": "giant_run",
+    "args": "--ice=2 --crumble=3 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f9b",
-    "seed": 615000,
-    "tool": "forge_run",
-    "args": "--world=9 --light=1 --ice=2 --d0=0.6 --d1=0.85 --cap=200000 --count=30 --iters=260"
+    "out": "night_riese_bandkaramell",
+    "seed": 715000,
+    "tool": "giant_run",
+    "args": "--belt=2 --caramel=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f10",
-    "seed": 616000,
-    "tool": "forge_run",
-    "args": "--world=10 --caramel=2 --d0=0.5 --d1=0.75 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_bandkaramell2",
+    "seed": 716000,
+    "tool": "giant_run",
+    "args": "--belt=2 --caramel=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f10b",
-    "seed": 617000,
-    "tool": "forge_run",
-    "args": "--world=10 --caramel=3 --belt=2 --ice=2 --d0=0.65 --d1=0.9 --cap=200000 --count=30 --iters=260"
+    "out": "night_riese_pilzbruch",
+    "seed": 717000,
+    "tool": "giant_run",
+    "args": "--shroom=2 --crumble=3 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f11",
-    "seed": 618000,
-    "tool": "forge_run",
-    "args": "--world=11 --ghost=1 --d0=0.55 --d1=0.8 --cap=150000 --count=30 --iters=260"
+    "out": "night_riese_mix",
+    "seed": 718000,
+    "tool": "giant_run",
+    "args": "--ice=2 --crumble=3 --belt=2 --caramel=2 --shroom=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   },
   {
-    "out": "night_f11b",
-    "seed": 619000,
-    "tool": "forge_run",
-    "args": "--world=11 --ghost=1 --crumble=4 --tele=1 --d0=0.7 --d1=0.95 --cap=200000 --count=30 --iters=260"
-  },
-  {
-    "out": "night_f12",
-    "seed": 620000,
-    "tool": "forge_run",
-    "args": "--world=12 --shroom=2 --d0=0.6 --d1=0.85 --cap=150000 --count=30 --iters=260"
-  },
-  {
-    "out": "night_f12b",
-    "seed": 621000,
-    "tool": "forge_run",
-    "args": "--world=12 --shroom=3 --crumble=4 --d0=0.75 --d1=1.0 --cap=200000 --count=30 --iters=260"
+    "out": "night_riese_mix2",
+    "seed": 719000,
+    "tool": "giant_run",
+    "args": "--ice=2 --crumble=3 --belt=2 --caramel=2 --shroom=2 --d0=0.95 --d1=1.3 --cap=200000 --iters=300"
   }
 ]
