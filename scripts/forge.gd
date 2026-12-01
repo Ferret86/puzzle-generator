@@ -344,4 +344,9 @@ func place_coins(map: Array, hrows: Array, base: Dictionary, want: int, easy: bo
 		placed += 1
 	if placed == 0:
 		return {}
+	# Schnellster Weg auf der fertigen Karte: Münzen blockieren Kisten,
+	# der Weg ohne Münzen kann also länger werden.
+	var f: Dictionary = analyze(cur, hrows, false)
+	if f["ok"]:
+		fast = f["sol"]
 	return {"map": cur, "sol": cur_sol, "fast": fast, "coins": placed}
