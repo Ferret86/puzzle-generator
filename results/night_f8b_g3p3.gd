@@ -1,0 +1,60 @@
+extends RefCounted
+## Automatisch erzeugt von tools/forge_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"sol": "RRLLRLRWDRDDLRLRLDDRULURRRURDDRRRRRRRUUUUDDLDLDWLLLLLULUURRUURRDRRD", "fast": "RRLLRLRWDRDDLDDRULURRRUURRUURRDWRRD", "score": 34.9, "map": [
+		" __H__x__wT  ",
+		"P_xH__s__w_Tc",
+		"_wwH_r____ER_",
+		"_TwH______T__",
+		"T1_A_________",
+		" _BHB____w_c_",
+		" __HR___Tw___",
+	], "h": [
+		"0000000000000",
+		"0000000000000",
+		"0000001111000",
+		"0000001111000",
+		"0000001111000",
+		"0000000000000",
+		"0000000000000",
+	]},
+	{"sol": "RLRLRLRUULUUUURDDDDDULUURRDRRRURRRRRDDDLRUUULUUR", "fast": "RLRLRUULUUUURDDDDDULUURRDRRRUUUWRRRRR", "score": 35.9, "map": [
+		"_B_H__wwwxE",
+		"_B_H__www_R",
+		"___H___ww__",
+		"_x_A__RwwR_",
+		"__HHR____RB",
+		"R_H______c_",
+		"P1H_r____w_",
+	], "h": [
+		"00000000000",
+		"00000000000",
+		"00000000000",
+		"00000000000",
+		"00000111100",
+		"00000111100",
+		"00000111100",
+	]},
+	{"sol": "RLDLLRLRLDDDDDDRUURRURLLULRDDLDDRRRRUUURUULDDRUWUURRR", "fast": "RLDLLRLRLDDDDDDRRRRRUUURUULDDRUWUURRR", "score": 36.8, "map": [
+		"  PwTTTHR__",
+		"__wwwwwA_E_",
+		"__wwwwwH__T",
+		"_c__~B_H_TR",
+		"xR_cc__H__T",
+		"__B__1TH_T_",
+		"xnwwT_HH___",
+		"__www_HRT__",
+		" _www_H___R",
+	], "h": [
+		"00000000000",
+		"00000000000",
+		"00000000000",
+		"01111000000",
+		"01111000000",
+		"01111000000",
+		"00000000000",
+		"00000000000",
+		"00000000000",
+	]},
+]
