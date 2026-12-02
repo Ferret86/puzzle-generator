@@ -1,17 +1,17 @@
 extends RefCounted
 ## Level-Schmiede: bewertet Karten nach echter Knobel-Schwierigkeit (nicht nur
-## nach Zugzahl), verbessert sie Schritt für Schritt und legt Münzen als kleine
-## Bonus-Rätsel an Stellen, die eine Extra-Idee verlangen.
+## nach Zugzahl), verbessert sie Schritt fÃ¼r Schritt und legt MÃ¼nzen als kleine
+## Bonus-RÃ¤tsel an Stellen, die eine Extra-Idee verlangen.
 ##
-## Maße (aus dem vollständigen Zustandsgraphen):
-##   traps     – Züge entlang der besten Lösung, die in eine Sackgasse führen
-##               (danach ist das Level nicht mehr lösbar)
-##   trap_spots – Stellen der Lösung, an denen mindestens eine Falle lauert
-##   dead      – Anteil aller erreichbaren Zustände, die Sackgassen sind
-##   switches  – wie oft zwischen verschiedenen Kisten gewechselt wird (Reihenfolge)
-##   backs     – Kisten, die später in Gegenrichtung zurückgeschoben werden (Umwege)
-##   turns     – Richtungswechsel einer Kiste
-##   states    – Größe des Suchraums
+## MaÃŸe (aus dem vollstÃ¤ndigen Zustandsgraphen):
+##   traps     â€“ ZÃ¼ge entlang der besten LÃ¶sung, die in eine Sackgasse fÃ¼hren
+##               (danach ist das Level nicht mehr lÃ¶sbar)
+##   trap_spots â€“ Stellen der LÃ¶sung, an denen mindestens eine Falle lauert
+##   dead      â€“ Anteil aller erreichbaren ZustÃ¤nde, die Sackgassen sind
+##   switches  â€“ wie oft zwischen verschiedenen Kisten gewechselt wird (Reihenfolge)
+##   backs     â€“ Kisten, die spÃ¤ter in Gegenrichtung zurÃ¼ckgeschoben werden (Umwege)
+##   turns     â€“ Richtungswechsel einer Kiste
+##   states    â€“ GrÃ¶ÃŸe des Suchraums
 
 const BoardScript := preload("res://scripts/board.gd")
 const LETTERS := ["R", "L", "D", "U", "W"]
@@ -20,12 +20,14 @@ const MOVABLE := ["B", "1", "2", "3", "x", "i", "m", "q", "k", "o", "T", "R", "M
 
 var rng := RandomNumberGenerator.new()
 var cap := 120000
+## Suchgrenze für die erste Analyse in improve() (Zufallskarten schnell verwerfen).
+var quick_cap := 40000
 
 
-# ───────────────────────── Analyse ─────────────────────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ Analyse â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-## Vollständige Breitensuche + Rückwärtssuche. need_all: Sieg nur mit allen Münzen.
-## Ergebnis "ok" = false, wenn unlösbar oder die Suchgrenze erreicht wurde.
+## VollstÃ¤ndige Breitensuche + RÃ¼ckwÃ¤rtssuche. need_all: Sieg nur mit allen MÃ¼nzen.
+## Ergebnis "ok" = false, wenn unlÃ¶sbar oder die Suchgrenze erreicht wurde.
 func analyze(map: Array, hrows: Array, need_all := true) -> Dictionary:
 	var board = BoardScript.new()
 	board.load_map(map, hrows)
@@ -67,8 +69,8 @@ func analyze(map: Array, hrows: Array, need_all := true) -> Dictionary:
 		if snaps.size() > cap:
 			return {"ok": false, "why": "cap"}
 	var n := succ.size()
-	# Rückwärts: Abstand jedes Zustands zum Sieg (-1 = Sackgasse)
-	# (Packed-Arrays in einem Array sind Kopien – daher normale Arrays)
+	# RÃ¼ckwÃ¤rts: Abstand jedes Zustands zum Sieg (-1 = Sackgasse)
+	# (Packed-Arrays in einem Array sind Kopien â€“ daher normale Arrays)
 	var rev: Array = []
 	rev.resize(n)
 	for i in n:
@@ -93,8 +95,8 @@ func analyze(map: Array, hrows: Array, need_all := true) -> Dictionary:
 				dist[v] = dist[u] + 1
 				q.append(v)
 	if dist[0] < 0:
-		return {"ok": false, "why": "unlösbar", "states": n}
-	# Beste Lösung ablaufen, dabei Fallen zählen
+		return {"ok": false, "why": "unlÃ¶sbar", "states": n}
+	# Beste LÃ¶sung ablaufen, dabei Fallen zÃ¤hlen
 	var sol := ""
 	var path := PackedInt32Array([0])
 	var cur := 0
@@ -134,7 +136,7 @@ func analyze(map: Array, hrows: Array, need_all := true) -> Dictionary:
 	return res
 
 
-## Kistenwechsel, Rückschübe und Kurven entlang einer Zugfolge.
+## Kistenwechsel, RÃ¼ckschÃ¼be und Kurven entlang einer Zugfolge.
 func _push_stats(map: Array, hrows: Array, sol: String) -> Dictionary:
 	var b = BoardScript.new()
 	b.load_map(map, hrows)
@@ -175,7 +177,7 @@ func _push_stats(map: Array, hrows: Array, sol: String) -> Dictionary:
 	return {"pushes": pushes, "switches": switches, "backs": backs, "turns": turns, "crates_used": used.size()}
 
 
-## Alle Felder, die man entlang der Lösung OHNE etwas zu schieben erlaufen könnte.
+## Alle Felder, die man entlang der LÃ¶sung OHNE etwas zu schieben erlaufen kÃ¶nnte.
 func _walk_along(map: Array, hrows: Array, sol: String) -> Dictionary:
 	var b = BoardScript.new()
 	b.load_map(map, hrows)
@@ -201,7 +203,7 @@ func _flood(b, seen: Dictionary) -> void:
 			todo.append(t)
 
 
-## Knobel-Wert einer analysierten Karte (je höher, desto kniffliger).
+## Knobel-Wert einer analysierten Karte (je hÃ¶her, desto kniffliger).
 static func score(a: Dictionary) -> float:
 	if not a.get("ok", false):
 		return -1.0
@@ -210,9 +212,9 @@ static func score(a: Dictionary) -> float:
 		+ 2.0 * log(maxf(1.0, float(a["states"]))) / log(10.0) + 4.0 * a["dead"]
 
 
-# ───────────────────────── Verbessern ─────────────────────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ Verbessern â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-## Verändert die Karte ein wenig: versetzt ein Objekt, setzt oder entfernt ein Hindernis.
+## VerÃ¤ndert die Karte ein wenig: versetzt ein Objekt, setzt oder entfernt ein Hindernis.
 func mutate(map: Array) -> Array:
 	var g: Array = []
 	for row in map:
@@ -232,7 +234,7 @@ func mutate(map: Array) -> Array:
 		return map
 	var r := rng.randf()
 	if r < 0.55 and not movable.is_empty():
-		# Objekt auf ein freies Wiesenfeld versetzen (meist in die Nähe)
+		# Objekt auf ein freies Wiesenfeld versetzen (meist in die NÃ¤he)
 		var a: Vector2i = movable[rng.randi() % movable.size()]
 		var near: Array = grass.filter(func(p: Vector2i) -> bool: return absi(p.x - a.x) + absi(p.y - a.y) <= 3)
 		var pool: Array = near if not near.is_empty() and rng.randf() < 0.75 else grass
@@ -254,15 +256,15 @@ func mutate(map: Array) -> Array:
 	return out
 
 
-## Bergsteigen: behält Veränderungen, die die Karte kniffliger machen, solange
-## die beste Lösung nicht länger als max_len wird. Münzen werden vorher entfernt.
-## goal: ab diesem Knobelwert darf früher aufgehört werden.
+## Bergsteigen: behÃ¤lt VerÃ¤nderungen, die die Karte kniffliger machen, solange
+## die beste LÃ¶sung nicht lÃ¤nger als max_len wird. MÃ¼nzen werden vorher entfernt.
+## goal: ab diesem Knobelwert darf frÃ¼her aufgehÃ¶rt werden.
 func improve(map: Array, hrows: Array, iters: int, max_len: int, keep: Callable = Callable(), goal := 1e9) -> Dictionary:
 	var best: Array = []
 	for row in map:
 		best.append((row as String).replace("c", "_"))
 	var full_cap := cap
-	cap = mini(full_cap, 40000)   # unbrauchbare Zufallskarten schnell verwerfen
+	cap = mini(full_cap, quick_cap)   # unbrauchbare Zufallskarten schnell verwerfen
 	var ba := analyze(best, hrows, false)
 	if not ba["ok"]:
 		cap = full_cap
@@ -275,7 +277,7 @@ func improve(map: Array, hrows: Array, iters: int, max_len: int, keep: Callable 
 		var m := mutate(best)
 		if keep.is_valid() and not keep.call(m):
 			continue
-		# Veränderungen, die den Suchraum explodieren lassen, früh abbrechen
+		# VerÃ¤nderungen, die den Suchraum explodieren lassen, frÃ¼h abbrechen
 		cap = mini(full_cap, maxi(15000, int(ba["states"]) * 3))
 		var a := analyze(m, hrows, false)
 		stale += 1
@@ -294,11 +296,11 @@ func improve(map: Array, hrows: Array, iters: int, max_len: int, keep: Callable 
 	return ba
 
 
-# ───────────────────────── Bonus-Münzen ─────────────────────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ Bonus-MÃ¼nzen â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-## Legt bis zu want Münzen an Stellen, die man nur mit einer Extra-Idee erreicht
-## (nicht einfach entlang der Lösung erlaufbar, und sie kosten zusätzliche
-## Kistenschübe). easy: in den ersten Leveln dürfen es auch kleine Umwege sein.
+## Legt bis zu want MÃ¼nzen an Stellen, die man nur mit einer Extra-Idee erreicht
+## (nicht einfach entlang der LÃ¶sung erlaufbar, und sie kosten zusÃ¤tzliche
+## KistenschÃ¼be). easy: in den ersten Leveln dÃ¼rfen es auch kleine Umwege sein.
 ## Ergebnis: {"map", "sol", "fast", "coins"} oder {} wenn nichts passt.
 func place_coins(map: Array, hrows: Array, base: Dictionary, want: int, easy: bool) -> Dictionary:
 	var fast: String = base["sol"]
@@ -333,8 +335,8 @@ func place_coins(map: Array, hrows: Array, base: Dictionary, want: int, easy: bo
 		if not a["ok"]:
 			continue
 		var extra := (a["sol"] as String).length() - cur_sol.length()
-		# Bonus-Rätsel: kostet zusätzliche Schübe, oder liegt abseits aller
-		# Laufwege der Lösung (man muss erst etwas umbauen, um hinzukommen)
+		# Bonus-RÃ¤tsel: kostet zusÃ¤tzliche SchÃ¼be, oder liegt abseits aller
+		# Laufwege der LÃ¶sung (man muss erst etwas umbauen, um hinzukommen)
 		var puzzle: bool = int(a["pushes"]) > base_push or (not walk.has(p) and extra >= 2)
 		if not puzzle and not (easy and extra >= 3):
 			continue
@@ -344,8 +346,8 @@ func place_coins(map: Array, hrows: Array, base: Dictionary, want: int, easy: bo
 		placed += 1
 	if placed == 0:
 		return {}
-	# Schnellster Weg auf der fertigen Karte: Münzen blockieren Kisten,
-	# der Weg ohne Münzen kann also länger werden.
+	# Schnellster Weg auf der fertigen Karte: MÃ¼nzen blockieren Kisten,
+	# der Weg ohne MÃ¼nzen kann also lÃ¤nger werden.
 	var f: Dictionary = analyze(cur, hrows, false)
 	if f["ok"]:
 		fast = f["sol"]
