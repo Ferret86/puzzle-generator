@@ -1,0 +1,56 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 7, "old": 33.0, "score": 72.4, "sol": "RLUURRDDRDLRDDLUUUUDLLDRRDRRRLLLUURDLDRRRRRRU", "fast": "RLUURRDDRDLRDDLUUUUDLLDRRDRRRLLLUURDLDRRRRRRU", "map": [
+		"  _H___~__ ",
+		"__1H___~__R",
+		"_RcHH__~___",
+		"PB__H_v~___",
+		"____H_v~___",
+		"_RB_AcvTE__",
+		" ___H_~__T_",
+	]},
+	{"idx": 11, "old": 35.6, "score": 81.1, "sol": "UUUULRDDLLLUUURDDDLDDURRDRUUDDRDRRUURUULLUURRULLDDDDRRURDDDLDRRRR", "fast": "UUUULRDDLLLUUURDDLDRRDRUDDRDRRUURUULLDRRURDDDLDRRRR", "map": [
+		"_R__H___~____",
+		"_R__H__c~____",
+		"__T_H___~~___",
+		"__B_H_>>>>>__",
+		"__T1H____~___",
+		"____H____~___",
+		"____HHB__~___",
+		"c_cP_H___~TR_",
+		"_____A___~_ER",
+	]},
+	{"idx": 15, "old": 37.4, "score": 80.6, "sol": "DRDDDDLRUUUULLDRURDDDDRDLDLURULRRDRRRUUUL", "fast": "DRDDDDLRUUUULLDRURDDDDRDLDLURULRRDRRRUUUL", "map": [
+		"_PRH___E_R",
+		"_B_HTT>>>T",
+		"___HT_R_RT",
+		"T_iHHTRiTT",
+		"iR_7H7RiR_",
+		"1iBiHR_i__",
+		"_c~_A_i_T_",
+		"T___HRTT  ",
+	]},
+	{"idx": 19, "old": 40.8, "score": 51.6, "sol": "DDLLURDRUUURURRRULLLULDDDDDLDRRRDR", "fast": "DDLLURDRUUURUULDDDDDLDRRRDR", "map": [
+		" ___vcc_  ",
+		" ___v_____",
+		"____~_____",
+		"TTP~~_____",
+		"_B_~______",
+		"___~R_____",
+		"___~_T____",
+		"  _~_ET__ ",
+	]},
+	{"idx": 27, "old": 52.4, "score": 113.1, "sol": "RULDLUULUURURUULLDDDDDRUULURRRURDLDRDDUURRURDDRDDLUUUUUDDDDDDDRRRRRRUUUUULRUU", "fast": "LUUUUULDRDDDDRRULDLUUUULURRRURDLDRRRURDDRDDLUUUUUURUU", "map": [
+		"_____H<<7H_E ",
+		"cT___HR_THTi_",
+		"_____H___HT_R",
+		"B_R1_A__RHT7T",
+		"i__T_HR__H___",
+		"__~TcHi__Hi__",
+		"__B_HH___H___",
+		"_BP_H<<<<HR__",
+		" _T_H_c_2D__R",
+	]},
+]

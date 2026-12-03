@@ -1,0 +1,66 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 1, "old": 26.5, "score": 44.1, "sol": "DLDLUURURDLDRRRDRRUWWWWWRRRR", "fast": "DLDLUURURDLDRRRDRRUWWWWWRRRR", "map": [
+		"  _~___~R__R",
+		"___~___~T___",
+		"_BP~T_T~wR_T",
+		"B__~_T_ww_E_",
+		"c_T~__wwwR_R",
+		"  _~RTwwwT_ ",
+	]},
+	{"idx": 5, "old": 33.5, "score": 69.7, "sol": "DRLRLRLRUUULUURDDDDRRRUURLDDRUULUURRDLUWLDDRDLULDDRRURRRURUUU", "fast": "DRLRLRLRUUULUURDDDDRRRUURLDDRUULUURRDLUWLDDRDLULDDRRURRRURUUU", "map": [
+		"___Hww_H_ET",
+		"___Hw__HR_T",
+		"B_HH___H__R",
+		"__H__cHH__R",
+		"R_H__BD__T_",
+		"PBA___HTTT_",
+		"_1H2R_HR___",
+	]},
+	{"idx": 9, "old": 34.9, "score": 70.7, "sol": "RLRLRURWDDDDLRLRLDDRULURRRUURRRRDDLLUULLDRDDRRRRDRRUUUUL", "fast": "RLRLRURWDDDDLRLDDRULURRRURDDRRRRDRRUUUUL", "map": [
+		" __H_____w_  ",
+		"PB_H__s__wRR_",
+		"_wwH_r_c__E_T",
+		"_TwH______R_T",
+		"_1_A____c__x_",
+		" __HT_B__wT_T",
+		" __H_____w_x_",
+	], "h": [
+		"0000000000000",
+		"0000000000000",
+		"0000001111000",
+		"0000001111000",
+		"0000001111000",
+		"0000000000000",
+		"0000000000000",
+	]},
+	{"idx": 13, "old": 37.1, "score": 66.0, "sol": "RRDDDDWWLLURWWWWRRLLRLRLRRRWWWWWDDRUUDDLDUUUWWWWUUURRRLRRR", "fast": "RRDDDDWWLLURWWWWRRLLRLRLRRRWWWWWUUURRRLRRR", "map": [
+		"PwwwwB_wwE_  ",
+		"TwwwwTTwwwT__",
+		"_R_ww________",
+		"xB_wwc_______",
+		"wwx~wn_ww____",
+		" ww~___www___",
+		" w_~c___ww___",
+	], "h": [
+		"0000000000000",
+		"0000000000000",
+		"0000011111000",
+		"0000011111000",
+		"0000000000000",
+		"0000000000000",
+		"0000000000000",
+	]},
+	{"idx": 29, "old": 78.2, "score": 149.4, "sol": "RRRRRRLLLLLLLRLRUULDLDRWRRRRRLRURRDLLULWUURURLRLLDDDRRLLLDDRURLUUULURLRWDRUURULDDLDDDRRRRRUU", "fast": "RRRRRRLLLLLLLRLRUULDLDRWRRRRRLRURRDLLULWUURURLRLLDDDRRLLLDDRURLUUULURLRWDRUURULDDLDDDRRRRRUU", "map": [
+		"  w_~1__H___",
+		"__w_~T__HR__",
+		"_www~___HH__",
+		"__wwwwwwTHE_",
+		"__wwwBTR_H_T",
+		"_Bwww____A_T",
+		"_cPwwc___HR_",
+		" _www_T__H  ",
+	]},
+]

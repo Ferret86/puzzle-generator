@@ -1,0 +1,71 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 0, "old": 14.2, "score": 32.4, "sol": "RRRLLDDDRURDLDRRRR", "fast": "RDDDRURDLDRRRR", "map": [
+		"P__c~_  ",
+		"___T~R__",
+		"__x_~_T_",
+		"_xB_~T__",
+		"_T__~_E_",
+		"  __~T__",
+	]},
+	{"idx": 4, "old": 18.5, "score": 42.9, "sol": "DDLUULURULURRDDDLDRRRR", "fast": "DDLUULURURDDLDRRRR", "map": [
+		"c__~___ ",
+		"___~____",
+		"x_x~__R_",
+		"__P~~T_T",
+		"TB__~E__",
+		"____~T__",
+	]},
+	{"idx": 8, "old": 20.6, "score": 43.7, "sol": "DDDRDULLDRDRUULURRRRRRDD", "fast": "DDDRDULLDRDRUULURRRRRRDD", "map": [
+		"TP_~__T_",
+		"_B_~TT__",
+		"T_x~____",
+		"___~RTR_",
+		"_xc~__TE",
+		" __~T_T_",
+		" __~__TR",
+	]},
+	{"idx": 12, "old": 22.3, "score": 47.5, "sol": "RUULLDRRRURDDLDDLRURRRRURU", "fast": "RUULLDRRRURDDLDRRRRURU", "map": [
+		"______~_  ",
+		"T_B__x~_RE",
+		"_RP_x_~~__",
+		" __R___~_R",
+		" _Rc___~T_",
+	]},
+	{"idx": 16, "old": 24.5, "score": 53.8, "sol": "RUDLLLDDDLUULURURDDLDRRRDRULURRRRR", "fast": "LLDDDLUULURURDDLDRRRDRULURRRRR", "map": [
+		"  __T_~__RR",
+		"T___Rc~TT__",
+		"____P_~TR__",
+		"x__R__~__E_",
+		"TB____~T_T_",
+		"R___x_~_R  ",
+	]},
+	{"idx": 20, "old": 27.0, "score": 58.2, "sol": "LDDDDRRLLLUUULURRURDLDRURDDDDLDRRRRR", "fast": "LDDDDRRLLLUUULURRURDLDRURDDDDLDRRRRR", "map": [
+		"  __T~__ ",
+		"___P_~___",
+		"_____~___",
+		"TBx_x~___",
+		"___T_~~__",
+		"T___c_~TR",
+		"  ____~_E",
+	]},
+	{"idx": 24, "old": 31.5, "score": 65.7, "sol": "DLLDDLUUULUURDLDRURDDLDRURRUURRURRD", "fast": "DLLDDLUUULUURDLDRURDDLDRURRUURRURRD", "map": [
+		"_____H___",
+		"__c_xA_RE",
+		"__xRPHTR_",
+		"T____H___",
+		"_B_1_H__ ",
+		" ____HR_ ",
+	]},
+	{"idx": 28, "old": 42.7, "score": 90.1, "sol": "DDDDRRLLUUURRDDDLDDRRULDLULUUUURRDDDLDLUUULURDRURDDDLDDRRRR", "fast": "DDDDRRLLUUURRDDDLDDRRULDLULUUUURRDDDLDLUUULURDRURDDDLDDRRRR", "map": [
+		" P1_H_T ",
+		"____H__ ",
+		"__xBH___",
+		"T_T_H___",
+		"___cHHT_",
+		"___x_H__",
+		" T___AE_",
+	]},
+]

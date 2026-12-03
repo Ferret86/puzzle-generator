@@ -1,0 +1,61 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 1, "old": 18.9, "score": 39.1, "sol": "DRDDLRRUULDDDLDRDRUUURULRURRDDLDR", "fast": "DRDDLRRUULDDDLDRDRUUURULRURRDDLDR", "map": [
+		"P_i_AiiTR",
+		"1i__HR_TR",
+		"TB_iHTi_T",
+		"ic_iH_iTT",
+		"____HiT__",
+		"_i__H_E_ ",
+	]},
+	{"idx": 5, "old": 24.1, "score": 57.7, "sol": "DLULURLDRRDRUULDDDDRDLDLUURRURRD", "fast": "DLULURLDRRDRUULDDDDRDLDLUURRURRD", "map": [
+		" R__HT_ ",
+		"_i__A_T ",
+		"iBPiHE_T",
+		"i1_iHR_i",
+		"___iHiiT",
+		" ic_H__i",
+		" _i_H__T",
+	]},
+	{"idx": 13, "old": 29.0, "score": 70.2, "sol": "DLLRDRDDLDLURRDRURUULDDDLDRRRRUU", "fast": "DDLDDLDLURRDRURUULDDDLDRRRRUU", "map": [
+		"__RTPi~T___ ",
+		"ci_iB_~TTE__",
+		"_T___T~_R_T_",
+		"T_T__~~__i_R",
+		"i_B__~_~_i__",
+		"_i__R~RRTiTR",
+		"_T___~iii_i ",
+		"  _Ri~___RT ",
+	]},
+	{"idx": 21, "old": 34.9, "score": 86.3, "sol": "UULUDDRDDLUUURUULLLDRURDDDDRRDRURUUULDDDDDLDRRRRR", "fast": "UULUDDRDDLUUURUULLLDRURDDDDRRDRURUUULDDDDDLDRRRRR", "map": [
+		"i__iHi__~_  ",
+		"_cx_Hi__~_TR",
+		"T_i_H_i_~_i_",
+		"_i__HRx_~TiT",
+		"iB_iA_B_~iii",
+		"i_1iH__T~_ii",
+		"___PH___~RiR",
+		" _T_Hi_i~__E",
+	]},
+	{"idx": 25, "old": 38.4, "score": 74.1, "sol": "UURLURDDLDRUURDLULDDDLDRRRRRURULURDDDLDLLUUUR", "fast": "UURLURDDLDRUURDLULDDDLDRRRRRURURDDLDLLUUUR", "map": [
+		"i_iiHciiii",
+		"iBiiHicii_",
+		"_B_iHTiET_",
+		"__1HHi_iii",
+		"P__A___T__",
+		"  _HiTi__i",
+	]},
+	{"idx": 29, "old": 61.4, "score": 128.5, "sol": "LLUUURULULDRRURDLDRRRUURUULDDDLLDRDRRUUULLLLDDLULUURUURLLDLDRRURDLDRRRRRDRULLUURURRUR", "fast": "LLUUURULULDRRURDLDRRRUURUULDDDLDRRUUULLLLDDLULUURULULDRRURDLDRRRRRDRULLUURURRUR", "map": [
+		"i_ii_~___H_E_",
+		"____c~___A_R_",
+		"_i_i~~TB_HHB_",
+		"____~___R1H_i",
+		"T_i_~ii__iHi_",
+		"iBTx~ii___H_R",
+		"___i~ciR__H~_",
+		"_x_P~____iH__",
+		"  __~__i__H  ",
+	]},
+]

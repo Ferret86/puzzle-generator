@@ -1,0 +1,66 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 3, "old": 23.5, "score": 49.9, "sol": "UUUURRDLULDDDLLUDRDDRUUUULURDDDDRDRRUU", "fast": "UUUURRDLULDDDLDDRUUUULURDDDDRDRRUU", "map": [
+		" __1_H_E ",
+		" __B_HT7T",
+		"cT_THH_R_",
+		"___RHTTTT",
+		"__P_H7___",
+		"____A_TRT",
+	]},
+	{"idx": 7, "old": 27.5, "score": 59.3, "sol": "DDRDDDDLUUURULULLDLDDRUURRRLUURRDDDDDLDRRRRRR", "fast": "DDRDDDDLUUURULULLDRRRLUURRDDDDDLDRRRRRR", "map": [
+		"  _P__~___T",
+		"7___R_~__T_",
+		"______~~_T_",
+		"__R____~TR_",
+		"c_T____~___",
+		" R_B___~RTT",
+		" 7R____~__E",
+	]},
+	{"idx": 11, "old": 30.2, "score": 75.0, "sol": "LLULDLUUURURDDDDRLRRRLLLRDLURRLRRRRRRUU", "fast": "LLULDLUUURURDDDDRLRRRLLLRDLURRLRRRRRRUU", "map": [
+		"___~___H_R ",
+		"__B~__RH__ ",
+		"_T_~___HHE_",
+		"___~~___H_R",
+		"__B7~c1_A__",
+		"_7P_~___H  ",
+	]},
+	{"idx": 15, "old": 31.8, "score": 70.2, "sol": "LDDLLRRUUULLDDULDDDDLDLLURRDRUUURULURURRURLRDDRRRRRD", "fast": "LDDLLRRUUULLDDULDDDDLDLLURRDRUUURULURURRURLRDDRRRRRD", "map": [
+		"  _7_H_R_R",
+		"T____HRRTT",
+		"7BT_PA____",
+		"T_T_1HR_TE",
+		"_c___H_T__",
+		"____RH_R__",
+	]},
+	{"idx": 19, "old": 33.2, "score": 72.6, "sol": "RRUURULLULDDDLDRURDDRUURURRDRLRLDDDLDLL", "fast": "RRUURULLULDDDLDRURDDRUURURRDDDDLDLL", "map": [
+		"__x_RH__R_T",
+		"_____HT_R_R",
+		"R_T__A_TR7_",
+		"__xB_H7cT__",
+		"_P__HHTTT__",
+		"_T__H_TT__R",
+		"__1RH_E___T",
+		"  __HR_RT  ",
+	]},
+	{"idx": 23, "old": 37.2, "score": 87.2, "sol": "UUULUURDDDDLDRRDRUUULURLRRRRRDRLRLUDD", "fast": "UUULUURDDDDLDRRDRUUULURLRRRRRRD", "map": [
+		"____R_~_T_",
+		"___~8x~TcR",
+		"_B8_x_~_7c",
+		"R____~~7_R",
+		"____R~TET_",
+		"_P___~_T__",
+		"_____~__  ",
+	]},
+	{"idx": 27, "old": 42.9, "score": 88.7, "sol": "LDDRULRRRRURUULDDDDRDDLLURDRULURDRUUUURULDDDDDRRDRRLU", "fast": "LDDRULRRRRURUULDDDDRDDLLURDRULURDRUUUURULDDDDDRRR", "map": [
+		" __~_1__HRR_",
+		" __~____HT_T",
+		"_P~~B___HT~_",
+		"7_~__R_TH___",
+		"7B~T___HH___",
+		"__~____A_E__",
+		"  ~___TH__c ",
+	]},
+]

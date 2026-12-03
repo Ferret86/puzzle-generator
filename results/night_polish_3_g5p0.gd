@@ -1,0 +1,67 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 4, "old": 22.6, "score": 49.2, "sol": "RUDLLLLUUUURRDLULDDDLDRRDRUUUURULDRRDD", "fast": "LLLUUURRDLULDDDLDRRDRUUUURULDRRDD", "map": [
+		" _1__H__  ",
+		" iB_iAiiiT",
+		"_cRi_HH_iR",
+		"__R_TcHT__",
+		"____PiH_iR",
+		"______H_i_",
+		"iiii_iH_E_",
+	]},
+	{"idx": 8, "old": 26.1, "score": 53.7, "sol": "UURRDLUUULLDDRDRULURDRULURRRRRRD", "fast": "UURRDLLULDRDRULURDRULURRRRRRD", "map": [
+		"_ci___~TR ",
+		"_T____~__R",
+		"ii__i~~TiR",
+		"___B_~_RE_",
+		"__PT_~__RR",
+	]},
+	{"idx": 12, "old": 28.2, "score": 33.2, "sol": "RULDDDRUUULUURRDLULDDDRUURURRRDRDDR", "fast": "RULDDDRUUULUURRDLULDDDRUURURRRDRDDR", "map": [
+		"___A__R___",
+		"___HT__R__",
+		"_cHH_ii___",
+		"P_H__T_R__",
+		"1BH__RiT__",
+		"__H__R_ER ",
+	]},
+	{"idx": 16, "old": 31.1, "score": 66.7, "sol": "DRURURUULUURDDDDLDDRULURRRURDLUDRRU", "fast": "DRURURUULUURDDDDLDDRULURRRURRU", "map": [
+		" i___~R_iTEi",
+		" _i__~i_RTiT",
+		"iRRi_~RTcTii",
+		"i_iTB~iii_iT",
+		"iPR__~_T____",
+		" i__x~Tii_i_",
+		" __xi~_R____",
+	]},
+	{"idx": 20, "old": 34.2, "score": 72.9, "sol": "RURULDLDRUUUUULURURDLDRRRRRRRRDRDLRULUUU", "fast": "RURULDLDRUUUUULURURDLDRRRRRRRRUU", "map": [
+		" i_~_T_~RTE__",
+		"___~_ii~TR_T_",
+		"i__~iiB~___RR",
+		"__~~__T~TT_ic",
+		"_i_~~i_~i_TTi",
+		"_x__~__~T_iTi",
+		"_iB_~__~TTTii",
+		"_Px_~T_~_Tcic",
+		"ii_i~__~__R  ",
+	]},
+	{"idx": 24, "old": 37.6, "score": 61.0, "sol": "RUUDDRRULDLUULUURDDDRDDLURURDRDLULDURUUURURRRDDR", "fast": "RUUDDRRULDLUULUURDDDRDDLURURDRDLULDURUUURURRRDDR", "map": [
+		"___A__T_",
+		"___HRi_T",
+		"_cRHH_TT",
+		"R_B_H_E_",
+		"P___HR__",
+		"iii_HTTT",
+		"1_T_H_  ",
+	]},
+	{"idx": 28, "old": 51.0, "score": 105.7, "sol": "LDDDRRUDLLUURURURDDDLDRRULLLDLUULURRURRDDLUULLURRRR", "fast": "LDDDRRUDLLUURURURDDDLDRRULLLDLUULURRURRDDLUULLURRRR", "map": [
+		"____i~iR_ ",
+		"ixi_i~iETi",
+		"i_P_B~_Tii",
+		"___x_~~___",
+		"__TicR~__i",
+		"___i__~__ ",
+		"______~i_ ",
+	]},
+]

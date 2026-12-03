@@ -1,0 +1,63 @@
+extends RefCounted
+## Automatisch erzeugt von tools/polish_run.gd – nicht von Hand ändern.
+
+const LEVELS := [
+	{"idx": 0, "old": 32.2, "score": 43.2, "sol": "DRULLDDDRULUURRDLRURRDRDLDDDRRRRUURRU", "fast": "DRULLDDDRULUURRDLRURRDRDLDDDRRRRUURRU", "map": [
+		"  ____H__T_",
+		"_PBc_TH_RRT",
+		"___KB_HTT_R",
+		"_MT___H_TRE",
+		"___T_HHR___",
+		"Z__T_HRR_TT",
+		"  _T_G___  ",
+	]},
+	{"idx": 4, "old": 36.4, "score": 77.4, "sol": "LLDDDDDRRUDLLUURUUURULULDDRDLRURRRRRRRRLDDDDRD", "fast": "LDLDDRUUURULLULDDRRRRRRRRDRDDDRD", "map": [
+		"_____H_T_R_",
+		"_____H_R___",
+		"__BP_G____c",
+		"___K_HR____",
+		"__M_HH_____",
+		"Z__THT____T",
+		"__RcH______",
+		" ___H____TE",
+	]},
+	{"idx": 8, "old": 40.6, "score": 90.4, "sol": "DDDRDLRURRRUULDRDLLLDLULLUUURLUDDDDRUURDLDRRRRDRUUULURRR", "fast": "DDDRDLRURRRUULDRDLLLDLULUURDLDRRRRDRUUULURRR", "map": [
+		"B_T_H_T_~_T_",
+		"cR_PH_B_~TT_",
+		"_cK_HH__~E_T",
+		"_T_iTH__~i_T",
+		"_R__THB_~RT_",
+		"_i_M_G__~___",
+		"Yi__iH__~_R_",
+	]},
+	{"idx": 12, "old": 44.5, "score": 93.1, "sol": "DLLURDRULURURDDDDLDRRRDRUUUURURRRDDULULLULDDDDDLDRURDRRRDRR", "fast": "DLLURDRULURURDDDDLDRRRDRUUUURUULDDDDDLDRURDRRRDRR", "map": [
+		"_ii__~_____H_  ",
+		"_c___~_____HT__",
+		"_BPi_~__R__H___",
+		"i____~_BR_iHR__",
+		"_T__~~_K_TcH___",
+		"_R__~N__T_TH___",
+		"____~______H_T_",
+		"_T_T~__i_y_GE  ",
+	]},
+	{"idx": 16, "old": 47.0, "score": 96.2, "sol": "DDLDDRUUURULDDDRULLDDDDDDRLUURUULUURRDLULDDDDRUUUUUURRRRRLLLLLDDRULURRRRRRRR", "fast": "DDLDDRUUURULDDDRULLDDDDRUULUURRDLULDDDDRUUUUUURRRRRLLLLLDDRULURRRRRRRR", "map": [
+		"_P_Gc_c~_iET_",
+		"zB_HRRR~T___i",
+		"__BH___~____R",
+		"___H___~TT__T",
+		"__TH___~~RRT_",
+		"_N_HRTTT~i_R_",
+		"_B_H__T_~____",
+		"__KH_i__~__RR",
+		"_icHRRTi~TT_T",
+	]},
+	{"idx": 20, "old": 50.8, "score": 116.3, "sol": "LDLDURRDLULDLDDRRUDLLURUURRDLULDLDDRRUULURURRRRRLLLLLDDRULURRRRRRRRD", "fast": "LDLDURRDLULDLDDRRUDLLURUURRDLULDLDDRRUULURURRRRRLLLLLDDRULURRRRRRRRD", "map": [
+		"RT_PGc_c~__ ",
+		"_BB_HRTT~RE ",
+		"_c__H__T~_TR",
+		"__MKHTTT~_R_",
+		"____H_R_~TR_",
+		"_Z_TH_T_~R__",
+		"  __H_T_~__ ",
+	]},
+]
