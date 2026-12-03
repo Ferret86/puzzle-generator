@@ -1,122 +1,98 @@
 [
-    {
-        "out":  "night_polish_1",
-        "seed":  801000,
-        "tool":  "polish_run",
-        "args":  "--world=1 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_2",
-        "seed":  802000,
-        "tool":  "polish_run",
-        "args":  "--world=2 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_3",
-        "seed":  803000,
-        "tool":  "polish_run",
-        "args":  "--world=3 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_4",
-        "seed":  804000,
-        "tool":  "polish_run",
-        "args":  "--world=4 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_5",
-        "seed":  805000,
-        "tool":  "polish_run",
-        "args":  "--world=5 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_6",
-        "seed":  806000,
-        "tool":  "polish_run",
-        "args":  "--world=6 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_7",
-        "seed":  807000,
-        "tool":  "polish_run",
-        "args":  "--world=7 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_8",
-        "seed":  808000,
-        "tool":  "polish_run",
-        "args":  "--world=8 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_9",
-        "seed":  809000,
-        "tool":  "polish_run",
-        "args":  "--world=9 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_10",
-        "seed":  810000,
-        "tool":  "polish_run",
-        "args":  "--world=10 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_11",
-        "seed":  811000,
-        "tool":  "polish_run",
-        "args":  "--world=11 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_polish_12",
-        "seed":  812000,
-        "tool":  "polish_run",
-        "args":  "--world=12 --minutes=310 --cap=250000 --gain=1.1"
-    },
-    {
-        "out":  "night_tag_kisten",
-        "seed":  900000,
-        "tool":  "forge_run",
-        "args":  "--d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_broesel",
-        "seed":  901000,
-        "tool":  "forge_run",
-        "args":  "--crumble=3 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_eis",
-        "seed":  902000,
-        "tool":  "forge_run",
-        "args":  "--ice=2 --crumble=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_tele",
-        "seed":  903000,
-        "tool":  "forge_run",
-        "args":  "--tele=1 --cloud=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_band",
-        "seed":  904000,
-        "tool":  "forge_run",
-        "args":  "--belt=2 --ice=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_licht",
-        "seed":  905000,
-        "tool":  "forge_run",
-        "args":  "--light=1 --ramp=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_karamell",
-        "seed":  906000,
-        "tool":  "forge_run",
-        "args":  "--caramel=2 --belt=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    },
-    {
-        "out":  "night_tag_pilz",
-        "seed":  907000,
-        "tool":  "forge_run",
-        "args":  "--shroom=2 --crumble=2 --d0=0.3 --d1=0.6 --cap=150000 --count=30 --iters=150"
-    }
+ {
+  "out": "night_day_w01_grund_leicht",
+  "seed": 950000,
+  "tool": "forge_run",
+  "args": "--d0=0.05 --d1=0.45 --cap=150000 --count=40 --iters=150"
+ },
+ {
+  "out": "night_day_w01_grund_schwer",
+  "seed": 951000,
+  "tool": "forge_run",
+  "args": "--d0=0.45 --d1=0.9 --cap=250000 --count=25 --iters=180"
+ },
+ {
+  "out": "night_day_w02_broesel_leicht",
+  "seed": 952000,
+  "tool": "forge_run",
+  "args": "--crumble=3 --d0=0.05 --d1=0.45 --cap=150000 --count=40 --iters=150"
+ },
+ {
+  "out": "night_day_w02_broesel_schwer",
+  "seed": 953000,
+  "tool": "forge_run",
+  "args": "--crumble=3 --d0=0.45 --d1=0.9 --cap=250000 --count=25 --iters=180"
+ },
+ {
+  "out": "night_day_w03_eis_alle",
+  "seed": 954000,
+  "tool": "forge_run",
+  "args": "--ice=2 --crumble=1 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w04_tele_alle",
+  "seed": 955000,
+  "tool": "forge_run",
+  "args": "--tele=1 --ice=1 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w05_wolke_alle",
+  "seed": 956000,
+  "tool": "forge_run",
+  "args": "--cloud=2 --crumble=1 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w06_band_alle",
+  "seed": 957000,
+  "tool": "forge_run",
+  "args": "--belt=2 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w07_rampe_alle",
+  "seed": 958000,
+  "tool": "forge_run",
+  "args": "--ramp=2 --belt=1 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w08_watt_leicht",
+  "seed": 959000,
+  "tool": "forge_run",
+  "args": "--tide=2 --d0=0.05 --d1=0.45 --cap=150000 --count=40 --iters=150"
+ },
+ {
+  "out": "night_day_w08_watt_schwer",
+  "seed": 960000,
+  "tool": "forge_run",
+  "args": "--tide=2 --d0=0.45 --d1=0.9 --cap=250000 --count=25 --iters=180"
+ },
+ {
+  "out": "night_day_w09_licht_alle",
+  "seed": 961000,
+  "tool": "forge_run",
+  "args": "--light=1 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w10_karamell_alle",
+  "seed": 962000,
+  "tool": "forge_run",
+  "args": "--caramel=2 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ },
+ {
+  "out": "night_day_w11_geist_leicht",
+  "seed": 963000,
+  "tool": "forge_run",
+  "args": "--ghost=1 --d0=0.05 --d1=0.45 --cap=150000 --count=40 --iters=150"
+ },
+ {
+  "out": "night_day_w11_geist_schwer",
+  "seed": 964000,
+  "tool": "forge_run",
+  "args": "--ghost=1 --d0=0.45 --d1=0.9 --cap=250000 --count=25 --iters=180"
+ },
+ {
+  "out": "night_day_w12_pilz_alle",
+  "seed": 965000,
+  "tool": "forge_run",
+  "args": "--shroom=2 --d0=0.05 --d1=0.9 --cap=200000 --count=35 --iters=160"
+ }
 ]
